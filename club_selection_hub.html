@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Selection Hub - GMU Coding Club Hub</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <meta name="description" content="Explore GMU's four specialized coding clubs: Web Development, AI & Machine Learning, Cybersecurity, and Embedded Systems. Find your perfect tech community.">
+  
+  <script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fgmucoding7267back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.9"></script>
+  <script type="module" src="https://static.rocket.new/rocket-shot.js?v=0.0.1"></script>
+  </head>
+<body class="font-source-sans bg-background">
+    <!-- Navigation Header -->
+    <header class="bg-primary shadow-custom-lg relative z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-10 w-10 text-secondary" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="text-xl font-inter font-bold text-white">GMU Coding Club</h1>
+                        <p class="text-secondary text-sm">Hub</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="homepage.html" class="text-white hover:text-secondary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200">Home</a>
+                        <a href="club_selection_hub.html" class="text-secondary px-3 py-2 rounded-md text-sm font-medium">Clubs</a>
+                        <a href="web_development_club_page.html" class="text-white hover:text-secondary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200">Projects</a>
+                        <a href="contact_registration_form.html" class="text-white hover:text-secondary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200">Contact</a>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="login_screen.html" class="text-white hover:text-secondary px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-200 border border-white/20 hover:border-secondary">Login</a>
+                    <a href="registration_screen.html" class="btn-primary">Join Now</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-white hover:text-secondary focus:outline-none focus:text-secondary" id="mobile-menu-button">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-primary-700">
+                <a href="homepage.html" class="text-white hover:text-secondary block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="club_selection_hub.html" class="text-secondary block px-3 py-2 rounded-md text-base font-medium">Clubs</a>
+                <a href="web_development_club_page.html" class="text-white hover:text-secondary block px-3 py-2 rounded-md text-base font-medium">Projects</a>
+                <a href="contact_registration_form.html" class="text-white hover:text-secondary block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+                <div class="flex space-x-2 px-3 py-2">
+                    <a href="login_screen.html" class="flex-1 text-center text-white hover:text-secondary px-3 py-2 rounded-lg text-sm font-medium border border-white/20 hover:border-secondary transition-colors duration-200">Login</a>
+                    <a href="registration_screen.html" class="flex-1 text-center btn-primary">Join Now</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1713998740833-f76168c04676" 
+                 alt="Modern university campus with students collaborating on technology projects in bright study spaces" 
+                 class="w-full h-full object-cover"
+                 onerror="this.src='https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+            <div class="absolute inset-0 bg-primary/80"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-4xl md:text-6xl font-inter font-bold text-white mb-6 leading-tight">
+                    Choose Your <span class="text-secondary">Tech Journey</span>
+                </h1>
+                
+                <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto leading-relaxed">
+                    Four specialized clubs, endless possibilities. Find your passion and join a community of innovators shaping the future of technology.
+                </p>
+
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
+                    <div class="text-white">
+                        <div class="text-3xl font-bold text-secondary mb-2">4</div>
+                        <div class="text-sm opacity-90">Specialized Clubs</div>
+                    </div>
+                    <div class="text-white">
+                        <div class="text-3xl font-bold text-secondary mb-2">500+</div>
+                        <div class="text-sm opacity-90">Active Members</div>
+                    </div>
+                    <div class="text-white">
+                        <div class="text-3xl font-bold text-secondary mb-2">50+</div>
+                        <div class="text-sm opacity-90">Projects Built</div>
+                    </div>
+                    <div class="text-white">
+                        <div class="text-3xl font-bold text-secondary mb-2">95%</div>
+                        <div class="text-sm opacity-90">Career Success Rate</div>
+                    </div>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="mb-8">
+                    <a href="#clubs" class="btn-primary text-lg px-8 py-4">
+                        Explore Clubs Below
+                        <svg class="ml-2 h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Club Selection Cards -->
+    <section id="clubs" class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-inter font-bold text-text-primary mb-6">
+                    Four Specialized <span class="text-primary">Learning Domains</span>
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Each club offers unique curriculum, expert mentorship, hands-on projects, and direct industry connections.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Web Development Club -->
+                <div class="club-card card p-8 group hover:transform hover:scale-105 transition-all duration-300 cursor-pointer relative overflow-hidden" data-club="web-dev">
+                    <!-- Background Pattern -->
+                    <div class="absolute top-0 right-0 w-32 h-32 opacity-5 group-hover:opacity-10 transition-opacity duration-300">
+                        <svg fill="currentColor" viewBox="0 0 24 24" class="w-full h-full text-blue-600">
+                            <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                        </svg>
+                    </div>
+
+                    <div class="relative z-10">
+                        <!-- Club Header -->
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center group-hover:bg-blue-200 transition-colors duration-300">
+                                <svg class="w-8 h-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                                </svg>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-2xl font-bold text-blue-600">150+</div>
+                                <div class="text-sm text-text-secondary">Members</div>
+                            </div>
+                        </div>
+
+                        <h3 class="text-2xl font-inter font-bold text-text-primary mb-4">Web Development</h3>
+                        <p class="text-text-secondary mb-6 leading-relaxed">
+                            Master full-stack development with modern frameworks like React, Node.js, and cloud technologies. Build responsive, scalable web applications.
+                        </p>
+
+                        <!-- Skills Tags -->
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">React</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Node.js</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">AWS</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">MongoDB</span>
+                        </div>
+
+                        <!-- Recent Project Highlight -->
+                        <div class="bg-blue-50 rounded-lg p-4 mb-6">
+                            <h4 class="font-inter font-semibold text-text-primary mb-2">Recent Project</h4>
+                            <p class="text-sm text-text-secondary">GMU Course Scheduler - Full-stack web app helping 2,000+ students plan their academic journey</p>
+                        </div>
+
+                        <!-- Member Testimonial -->
+                        <div class="border-l-4 border-blue-600 pl-4 mb-6">
+                            <p class="text-sm text-text-secondary italic mb-2">"Joined as a beginner, now I'm interning at Microsoft. The hands-on projects made all the difference."</p>
+                            <p class="text-xs text-text-muted">- Alex Chen, CS Senior</p>
+                        </div>
+
+                        <!-- Action Button -->
+                        <a href="web_development_club_page.html" class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium group-hover:translate-x-2 transition-transform duration-300">
+                            Explore Web Dev Club
+                            <svg class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- AI & Machine Learning Club -->
+                <div class="club-card card p-8 group hover:transform hover:scale-105 transition-all duration-300 cursor-pointer relative overflow-hidden" data-club="ai-ml">
+                    <!-- Background Pattern -->
+                    <div class="absolute top-0 right-0 w-32 h-32 opacity-5 group-hover:opacity-10 transition-opacity duration-300">
+                        <svg fill="currentColor" viewBox="0 0 24 24" class="w-full h-full text-purple-600">
+                            <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                        </svg>
+                    </div>
+
+                    <div class="relative z-10">
+                        <!-- Club Header -->
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-16 h-16 bg-purple-100 rounded-xl flex items-center justify-center group-hover:bg-purple-200 transition-colors duration-300">
+                                <svg class="w-8 h-8 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                                </svg>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-2xl font-bold text-purple-600">120+</div>
+                                <div class="text-sm text-text-secondary">Members</div>
+                            </div>
+                        </div>
+
+                        <h3 class="text-2xl font-inter font-bold text-text-primary mb-4">AI & Machine Learning</h3>
+                        <p class="text-text-secondary mb-6 leading-relaxed">
+                            Dive into neural networks, deep learning, and data science. Work with cutting-edge AI technologies and real-world datasets.
+                        </p>
+
+                        <!-- Skills Tags -->
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Python</span>
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">TensorFlow</span>
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">PyTorch</span>
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Pandas</span>
+                        </div>
+
+                        <!-- Recent Project Highlight -->
+                        <div class="bg-purple-50 rounded-lg p-4 mb-6">
+                            <h4 class="font-inter font-semibold text-text-primary mb-2">Recent Project</h4>
+                            <p class="text-sm text-text-secondary">Smart Campus Navigation - AI-powered app using computer vision for indoor navigation</p>
+                        </div>
+
+                        <!-- Member Testimonial -->
+                        <div class="border-l-4 border-purple-600 pl-4 mb-6">
+                            <p class="text-sm text-text-secondary italic mb-2">"The AI club's hands-on approach helped me land a summer internship at Google's AI division."</p>
+                            <p class="text-xs text-text-muted">- Sarah Martinez, IT Junior</p>
+                        </div>
+
+                        <!-- Action Button -->
+                        <a href="contact_registration_form.html" class="inline-flex items-center text-purple-600 hover:text-purple-800 font-medium group-hover:translate-x-2 transition-transform duration-300">
+                            Explore AI Club
+                            <svg class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Cybersecurity Club -->
+                <div class="club-card card p-8 group hover:transform hover:scale-105 transition-all duration-300 cursor-pointer relative overflow-hidden" data-club="cybersecurity">
+                    <!-- Background Pattern -->
+                    <div class="absolute top-0 right-0 w-32 h-32 opacity-5 group-hover:opacity-10 transition-opacity duration-300">
+                        <svg fill="currentColor" viewBox="0 0 24 24" class="w-full h-full text-red-600">
+                            <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+
+                    <div class="relative z-10">
+                        <!-- Club Header -->
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-16 h-16 bg-red-100 rounded-xl flex items-center justify-center group-hover:bg-red-200 transition-colors duration-300">
+                                <svg class="w-8 h-8 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-2xl font-bold text-red-600">110+</div>
+                                <div class="text-sm text-text-secondary">Members</div>
+                            </div>
+                        </div>
+
+                        <h3 class="text-2xl font-inter font-bold text-text-primary mb-4">Cybersecurity</h3>
+                        <p class="text-text-secondary mb-6 leading-relaxed">
+                            Learn ethical hacking, penetration testing, and digital forensics. Protect systems and data in our increasingly connected world.
+                        </p>
+
+                        <!-- Skills Tags -->
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm font-medium">Kali Linux</span>
+                            <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm font-medium">Wireshark</span>
+                            <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm font-medium">Metasploit</span>
+                            <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm font-medium">OSINT</span>
+                        </div>
+
+                        <!-- Recent Project Highlight -->
+                        <div class="bg-red-50 rounded-lg p-4 mb-6">
+                            <h4 class="font-inter font-semibold text-text-primary mb-2">Recent Project</h4>
+                            <p class="text-sm text-text-secondary">Campus Security Audit - Comprehensive penetration testing of GMU's network infrastructure</p>
+                        </div>
+
+                        <!-- Member Testimonial -->
+                        <div class="border-l-4 border-red-600 pl-4 mb-6">
+                            <p class="text-sm text-text-secondary italic mb-2">"The hands-on approach to ethical hacking prepared me for real-world challenges. Now working at Lockheed Martin."</p>
+                            <p class="text-xs text-text-muted">- David Kim, Cyber Eng Senior</p>
+                        </div>
+
+                        <!-- Action Button -->
+                        <a href="contact_registration_form.html" class="inline-flex items-center text-red-600 hover:text-red-800 font-medium group-hover:translate-x-2 transition-transform duration-300">
+                            Explore Security Club
+                            <svg class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Embedded Systems Club -->
+                <div class="club-card card p-8 group hover:transform hover:scale-105 transition-all duration-300 cursor-pointer relative overflow-hidden" data-club="embedded">
+                    <!-- Background Pattern -->
+                    <div class="absolute top-0 right-0 w-32 h-32 opacity-5 group-hover:opacity-10 transition-opacity duration-300">
+                        <svg fill="currentColor" viewBox="0 0 24 24" class="w-full h-full text-green-600">
+                            <path d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                        </svg>
+                    </div>
+
+                    <div class="relative z-10">
+                        <!-- Club Header -->
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-16 h-16 bg-green-100 rounded-xl flex items-center justify-center group-hover:bg-green-200 transition-colors duration-300">
+                                <svg class="w-8 h-8 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                                </svg>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-2xl font-bold text-green-600">85+</div>
+                                <div class="text-sm text-text-secondary">Members</div>
+                            </div>
+                        </div>
+
+                        <h3 class="text-2xl font-inter font-bold text-text-primary mb-4">Embedded Systems</h3>
+                        <p class="text-text-secondary mb-6 leading-relaxed">
+                            Bridge hardware and software with IoT development, microcontrollers, and robotics. Build smart devices that interact with the physical world.
+                        </p>
+
+                        <!-- Skills Tags -->
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Arduino</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Raspberry Pi</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">C/C++</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">IoT</span>
+                        </div>
+
+                        <!-- Recent Project Highlight -->
+                        <div class="bg-green-50 rounded-lg p-4 mb-6">
+                            <h4 class="font-inter font-semibold text-text-primary mb-2">Recent Project</h4>
+                            <p class="text-sm text-text-secondary">Smart Greenhouse System - IoT-enabled automated plant care with sensor monitoring</p>
+                        </div>
+
+                        <!-- Member Testimonial -->
+                        <div class="border-l-4 border-green-600 pl-4 mb-6">
+                            <p class="text-sm text-text-secondary italic mb-2">"Working with hardware and software together opened up amazing career opportunities in robotics."</p>
+                            <p class="text-xs text-text-muted">- Maria Rodriguez, EE Junior</p>
+                        </div>
+
+                        <!-- Action Button -->
+                        <a href="contact_registration_form.html" class="inline-flex items-center text-green-600 hover:text-green-800 font-medium group-hover:translate-x-2 transition-transform duration-300">
+                            Explore Embedded Club
+                            <svg class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Quiz Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-inter font-bold text-text-primary mb-6">
+                    Not Sure Which Club <span class="text-primary">Fits You?</span>
+                </h2>
+                <p class="text-xl text-text-secondary mb-8">
+                    Take our quick quiz to discover your perfect tech community based on your interests and career goals.
+                </p>
+            </div>
+
+            <div class="card p-8" id="quiz-container">
+                <div class="quiz-question active" data-question="1">
+                    <h3 class="text-xl font-inter font-semibold text-text-primary mb-6">What excites you most about technology?</h3>
+                    <div class="space-y-4">
+                        <button class="quiz-option w-full text-left p-4 rounded-lg border border-surface-200 hover:border-primary hover:bg-primary/5 transition-all duration-200" data-value="web">
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                    <svg class="w-4 h-4 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9v-9m0-9v9" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-text-primary">Building user experiences</div>
+                                    <div class="text-sm text-text-secondary">Creating websites and apps that people love to use</div>
+                                </div>
+                            </div>
+                        </button>
+                        <button class="quiz-option w-full text-left p-4 rounded-lg border border-surface-200 hover:border-primary hover:bg-primary/5 transition-all duration-200" data-value="ai">
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 bg-purple-100 rounded-lg flex items-center justify-center mr-4">
+                                    <svg class="w-4 h-4 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-text-primary">Teaching machines to think</div>
+                                    <div class="text-sm text-text-secondary">Exploring artificial intelligence and data patterns</div>
+                                </div>
+                            </div>
+                        </button>
+                        <button class="quiz-option w-full text-left p-4 rounded-lg border border-surface-200 hover:border-primary hover:bg-primary/5 transition-all duration-200" data-value="security">
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 bg-red-100 rounded-lg flex items-center justify-center mr-4">
+                                    <svg class="w-4 h-4 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-text-primary">Protecting digital assets</div>
+                                    <div class="text-sm text-text-secondary">Securing systems and fighting cyber threats</div>
+                                </div>
+                            </div>
+                        </button>
+                        <button class="quiz-option w-full text-left p-4 rounded-lg border border-surface-200 hover:border-primary hover:bg-primary/5 transition-all duration-200" data-value="embedded">
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+                                    <svg class="w-4 h-4 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-text-primary">Building smart devices</div>
+                                    <div class="text-sm text-text-secondary">Connecting hardware with software and IoT</div>
+                                </div>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="quiz-result hidden text-center" id="quiz-result">
+                    <div class="mb-6">
+                        <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-inter font-bold text-text-primary mb-4" id="result-title">Perfect Match Found!</h3>
+                        <p class="text-text-secondary mb-6" id="result-description">Based on your interests, we recommend:</p>
+                    </div>
+                    <div class="bg-surface rounded-lg p-6 mb-6" id="result-club">
+                        <!-- Dynamic content will be inserted here -->
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="registration_screen.html" class="btn-primary">Join This Club</a>
+                        <button onclick="resetQuiz()" class="text-primary hover:text-primary-700 px-6 py-3 rounded-lg font-medium transition-colors duration-200">Take Quiz Again</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-primary relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <img src="https://images.unsplash.com/photo-1670664356976-652fbbf105f5" 
+                 alt="Diverse group of university students collaborating on coding projects in modern tech lab" 
+                 class="w-full h-full object-cover"
+                 onerror="this.src='https://images.pixabay.com/photo/2015/05/31/10/55/man-791049_1280.jpg'; this.onerror=null;">
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-inter font-bold text-white mb-6">
+                Ready to Start Your <span class="text-secondary">Tech Journey?</span>
+            </h2>
+            <p class="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
+                Join hundreds of students who are building the future of technology. Your journey from learner to leader starts with a single click.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="registration_screen.html" class="btn-primary text-lg px-8 py-4 w-full sm:w-auto">
+                    Join GMU Coding Club
+                    <svg class="ml-2 h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                </a>
+                <a href="contact_registration_form.html" class="text-white hover:text-secondary px-8 py-4 rounded-lg text-lg font-medium transition-colors duration-200 border border-white/20 hover:border-secondary w-full sm:w-auto text-center">
+                    Have Questions?
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-secondary mr-3" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                        <h3 class="text-xl font-inter font-bold">GMU Coding Club Hub</h3>
+                    </div>
+                    <p class="text-white/80 mb-6 max-w-md">
+                        Igniting Innovation, Inspiring Transformation. Where Code Meets Community at George Mason University.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-white/60 hover:text-secondary transition-colors duration-200">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-white/60 hover:text-secondary transition-colors duration-200">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-white/60 hover:text-secondary transition-colors duration-200">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-white/60 hover:text-secondary transition-colors duration-200">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.347-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-inter font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="homepage.html" class="text-white/80 hover:text-secondary transition-colors duration-200">Home</a></li>
+                        <li><a href="web_development_club_page.html" class="text-white/80 hover:text-secondary transition-colors duration-200">Projects</a></li>
+                        <li><a href="contact_registration_form.html" class="text-white/80 hover:text-secondary transition-colors duration-200">Events</a></li>
+                        <li><a href="registration_screen.html" class="text-white/80 hover:text-secondary transition-colors duration-200">Join Now</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-lg font-inter font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-white/80">
+                        <li>George Mason University</li>
+                        <li>4400 University Drive</li>
+                        <li>Fairfax, VA 22030</li>
+                        <li class="pt-2">
+                            <a href="mailto:info@gmucodingclub.org" class="hover:text-secondary transition-colors duration-200">
+                                info@gmucodingclub.org
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 mt-12 pt-8 text-center">
+                <p class="text-white/60">
+                    © 2025 GMU Coding Club Hub. All Rights Reserved. | 
+                    <a href="javascript:void(0)" class="hover:text-secondary transition-colors duration-200">Privacy Policy</a> | 
+                    <a href="javascript:void(0)" class="hover:text-secondary transition-colors duration-200">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Quiz Functionality
+        const quizData = {
+            web: {
+                title: "Web Development Club",
+                description: "Perfect for building user-facing applications and full-stack solutions",
+                icon: "M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4",
+                color: "blue",
+                link: "web_development_club_page.html"
+            },
+            ai: {
+                title: "AI & Machine Learning Club",
+                description: "Ideal for exploring data science and artificial intelligence",
+                icon: "M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z",
+                color: "purple",
+                link: "contact_registration_form.html"
+            },
+            security: {
+                title: "Cybersecurity Club",
+                description: "Great for protecting systems and learning ethical hacking",
+                icon: "M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z",
+                color: "red",
+                link: "contact_registration_form.html"
+            },
+            embedded: {
+                title: "Embedded Systems Club",
+                description: "Perfect for hardware-software integration and IoT development",
+                icon: "M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z",
+                color: "green",
+                link: "contact_registration_form.html"
+            }
+        };
+
+        // Quiz option click handlers
+        document.querySelectorAll('.quiz-option').forEach(option => {
+            option.addEventListener('click', function() {
+                const value = this.getAttribute('data-value');
+                showQuizResult(value);
+            });
+        });
+
+        function showQuizResult(clubType) {
+            const question = document.querySelector('.quiz-question');
+            const result = document.getElementById('quiz-result');
+            const resultClub = document.getElementById('result-club');
+            const club = quizData[clubType];
+
+            // Hide question, show result
+            question.classList.remove('active');
+            result.classList.remove('hidden');
+
+            // Populate result content
+            resultClub.innerHTML = `
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-${club.color}-100 rounded-lg flex items-center justify-center mr-4">
+                        <svg class="w-6 h-6 text-${club.color}-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="${club.icon}" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-inter font-bold text-text-primary">${club.title}</h4>
+                        <p class="text-text-secondary">${club.description}</p>
+                    </div>
+                </div>
+                <a href="${club.link}" class="inline-flex items-center text-${club.color}-600 hover:text-${club.color}-800 font-medium">
+                    Learn More About This Club
+                    <svg class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                </a>
+            `;
+        }
+
+        function resetQuiz() {
+            const question = document.querySelector('.quiz-question');
+            const result = document.getElementById('quiz-result');
+            
+            result.classList.add('hidden');
+            question.classList.add('active');
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('shadow-custom-xl');
+            } else {
+                header.classList.remove('shadow-custom-xl');
+            }
+        });
+
+        // Club card hover effects
+        document.querySelectorAll('.club-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

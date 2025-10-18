@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GMU Coding Club Hub - Igniting Innovation, Inspiring Transformation</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <meta name="description" content="Join GMU Coding Club - Where Code Meets Community. Building Tomorrow's Tech Leaders Today through hands-on learning and collaborative technology exploration.">
+  
+  <script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fgmucoding7267back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.9"></script>
+  <script type="module" src="https://static.rocket.new/rocket-shot.js?v=0.0.1"></script>
+  </head>
+<body class="font-source-sans bg-background">
+    <!-- Navigation Header -->
+    <header class="bg-primary shadow-custom-lg relative z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-10 w-10 text-secondary" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="text-xl font-inter font-bold text-white">GMU Coding Club</h1>
+                        <p class="text-secondary text-sm">Hub</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="homepage.html" class="text-white hover:text-secondary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200">Home</a>
+                        <a href="club_selection_hub.html" class="text-white hover:text-secondary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200">Clubs</a>
+                        <a href="web_development_club_page.html" class="text-white hover:text-secondary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200">Projects</a>
+                        <a href="contact_registration_form.html" class="text-white hover:text-secondary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200">Contact</a>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="login_screen.html" class="text-white hover:text-secondary px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-200 border border-white/20 hover:border-secondary">Login</a>
+                    <a href="registration_screen.html" class="btn-primary">Join Now</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-white hover:text-secondary focus:outline-none focus:text-secondary" id="mobile-menu-button">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-primary-700">
+                <a href="homepage.html" class="text-white hover:text-secondary block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="club_selection_hub.html" class="text-white hover:text-secondary block px-3 py-2 rounded-md text-base font-medium">Clubs</a>
+                <a href="web_development_club_page.html" class="text-white hover:text-secondary block px-3 py-2 rounded-md text-base font-medium">Projects</a>
+                <a href="contact_registration_form.html" class="text-white hover:text-secondary block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+                <div class="flex space-x-2 px-3 py-2">
+                    <a href="login_screen.html" class="flex-1 text-center text-white hover:text-secondary px-3 py-2 rounded-lg text-sm font-medium border border-white/20 hover:border-secondary transition-colors duration-200">Login</a>
+                    <a href="registration_screen.html" class="flex-1 text-center btn-primary">Join Now</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1623725699550-308935cfaa27" 
+                 alt="Modern university campus building with students collaborating on technology projects" 
+                 class="w-full h-full object-cover"
+                 onerror="this.src='https://images.pexels.com/photos/256490/pexels-photo-256490.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+            <div class="absolute inset-0 bg-primary/80"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="max-w-4xl mx-auto">
+                <!-- Mission Statement -->
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-inter font-bold text-white mb-6 leading-tight">
+                    Igniting <span class="text-secondary">Innovation</span>,<br>
+                    Inspiring <span class="text-secondary">Transformation</span>
+                </h1>
+                
+                <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto leading-relaxed">
+                    Where Code Meets Community. Join GMU's premier coding club and bridge the gap between academic theory and real-world application.
+                </p>
+
+                <!-- Key Messages -->
+                <div class="flex flex-wrap justify-center gap-4 mb-12">
+                    <span class="bg-secondary/20 text-secondary px-4 py-2 rounded-full text-sm font-medium">Learn. Build. Connect. Lead.</span>
+                    <span class="bg-white/20 text-white px-4 py-2 rounded-full text-sm font-medium">Building Tomorrow's Tech Leaders Today</span>
+                </div>
+
+                <!-- Dual CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16">
+                    <a href="registration_screen.html" class="btn-primary text-lg px-8 py-4 w-full sm:w-auto">
+                        Join the Community
+                        <svg class="ml-2 h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </a>
+                    <a href="login_screen.html" class="btn-secondary text-lg px-8 py-4 w-full sm:w-auto">
+                        Member Login
+                        <svg class="ml-2 h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Trust Indicators -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div class="text-white">
+                        <div class="text-3xl font-bold text-secondary mb-2">500+</div>
+                        <div class="text-sm opacity-90">Active Members</div>
+                    </div>
+                    <div class="text-white">
+                        <div class="text-3xl font-bold text-secondary mb-2">50+</div>
+                        <div class="text-sm opacity-90">Projects Built</div>
+                    </div>
+                    <div class="text-white">
+                        <div class="text-3xl font-bold text-secondary mb-2">4</div>
+                        <div class="text-sm opacity-90">Specialized Clubs</div>
+                    </div>
+                    <div class="text-white">
+                        <div class="text-3xl font-bold text-secondary mb-2">95%</div>
+                        <div class="text-sm opacity-90">Career Success Rate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10">
+            <div class="animate-bounce">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-inter font-bold text-text-primary mb-6">
+                    Why Choose <span class="text-primary">GMU Coding Club?</span>
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    We're not just another student organization. We're a community of innovators, builders, and future tech leaders.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Hands-on Learning -->
+                <div class="card p-8 text-center hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-inter font-semibold text-text-primary mb-4">Hands-on Learning</h3>
+                    <p class="text-text-secondary">Build real projects, not just theoretical knowledge. Our project-based approach ensures you graduate with a portfolio that impresses employers.</p>
+                </div>
+
+                <!-- Industry Connections -->
+                <div class="card p-8 text-center hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-secondary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-inter font-semibold text-text-primary mb-4">Industry Connections</h3>
+                    <p class="text-text-secondary">Network with tech professionals, attend exclusive workshops, and get direct access to internship and job opportunities.</p>
+                </div>
+
+                <!-- Peer Collaboration -->
+                <div class="card p-8 text-center hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-accent-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-inter font-semibold text-text-primary mb-4">Peer Collaboration</h3>
+                    <p class="text-text-secondary">Learn from and with your peers. Our collaborative environment fosters knowledge sharing and lifelong friendships.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialized Clubs Preview -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-inter font-bold text-text-primary mb-6">
+                    Four Specialized <span class="text-primary">Learning Paths</span>
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto mb-8">
+                    Choose your adventure. Each club offers specialized curriculum, expert mentorship, and hands-on projects.
+                </p>
+                <a href="club_selection_hub.html" class="btn-primary">Explore All Clubs</a>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Web Development -->
+                <div class="card p-6 hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-inter font-semibold text-text-primary mb-2">Web Development</h3>
+                    <p class="text-text-secondary text-sm mb-4">Full-stack development, modern frameworks, and responsive design.</p>
+                    <div class="text-sm text-primary font-medium">120+ Members</div>
+                </div>
+
+                <!-- AI & Machine Learning -->
+                <div class="card p-6 hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-inter font-semibold text-text-primary mb-2">AI & ML</h3>
+                    <p class="text-text-secondary text-sm mb-4">Machine learning, neural networks, and data science projects.</p>
+                    <div class="text-sm text-primary font-medium">85+ Members</div>
+                </div>
+
+                <!-- Cybersecurity -->
+                <div class="card p-6 hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-inter font-semibold text-text-primary mb-2">Cybersecurity</h3>
+                    <p class="text-text-secondary text-sm mb-4">Ethical hacking, security analysis, and digital forensics.</p>
+                    <div class="text-sm text-primary font-medium">95+ Members</div>
+                </div>
+
+                <!-- Embedded Systems -->
+                <div class="card p-6 hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-inter font-semibold text-text-primary mb-2">Embedded Systems</h3>
+                    <p class="text-text-secondary text-sm mb-4">IoT development, microcontrollers, and hardware programming.</p>
+                    <div class="text-sm text-primary font-medium">70+ Members</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Member Testimonials -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-inter font-bold text-text-primary mb-6">
+                    Success <span class="text-primary">Stories</span>
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Hear from our members who've transformed their careers through hands-on learning and community support.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="card p-8">
+                    <div class="flex items-center mb-6">
+                        <img src="https://images.unsplash.com/photo-1522783614550-9a4e5658a1c3" 
+                             alt="Portrait of Alex Chen, Computer Science student and web development club member" 
+                             class="w-12 h-12 rounded-full object-cover mr-4"
+                             onerror="this.src='https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                        <div>
+                            <h4 class="font-inter font-semibold text-text-primary">Alex Chen</h4>
+                            <p class="text-sm text-text-secondary">CS Senior, Web Dev Club</p>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary mb-4">"Joining the Web Dev club was the best decision I made at GMU. I went from knowing basic HTML to building full-stack applications. Now I have a job lined up at Microsoft!"</p>
+                    <div class="flex text-secondary">
+                        <svg class="

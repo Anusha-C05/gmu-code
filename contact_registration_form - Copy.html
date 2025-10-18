@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Registration - GMU Coding Club Hub</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <meta name="description" content="Contact GMU Coding Club or register for membership. Multi-step onboarding with department-specific customization for students and faculty.">
+  
+  <script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fgmucoding7267back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.9"></script>
+  <script type="module" src="https://static.rocket.new/rocket-shot.js?v=0.0.1"></script>
+  </head>
+<body class="font-source-sans bg-background">
+    <!-- Navigation Header -->
+    <header class="bg-primary shadow-custom-lg relative z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-10 w-10 text-secondary" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="text-xl font-inter font-bold text-white">GMU Coding Club</h1>
+                        <p class="text-secondary text-sm">Hub</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="homepage.html" class="text-white hover:text-secondary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200">Home</a>
+                        <a href="club_selection_hub.html" class="text-white hover:text-secondary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200">Clubs</a>
+                        <a href="web_development_club_page.html" class="text-white hover:text-secondary px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200">Projects</a>
+                        <a href="contact_registration_form.html" class="text-secondary px-3 py-2 rounded-md text-sm font-medium">Contact</a>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="login_screen.html" class="text-white hover:text-secondary px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-200 border border-white/20 hover:border-secondary">Login</a>
+                    <a href="registration_screen.html" class="btn-primary">Join Now</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-white hover:text-secondary focus:outline-none focus:text-secondary" id="mobile-menu-button">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-primary-700">
+                <a href="homepage.html" class="text-white hover:text-secondary block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="club_selection_hub.html" class="text-white hover:text-secondary block px-3 py-2 rounded-md text-base font-medium">Clubs</a>
+                <a href="web_development_club_page.html" class="text-white hover:text-secondary block px-3 py-2 rounded-md text-base font-medium">Projects</a>
+                <a href="contact_registration_form.html" class="text-secondary block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+                <div class="flex space-x-2 px-3 py-2">
+                    <a href="login_screen.html" class="flex-1 text-center text-white hover:text-secondary px-3 py-2 rounded-lg text-sm font-medium border border-white/20 hover:border-secondary transition-colors duration-200">Login</a>
+                    <a href="registration_screen.html" class="flex-1 text-center btn-primary">Join Now</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 bg-primary overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1651990892631-723da6447d7d" 
+                 alt="Students collaborating on coding projects in modern university computer lab with multiple monitors" 
+                 class="w-full h-full object-cover"
+                 onerror="this.src='https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+            <div class="absolute inset-0 bg-primary/85"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-inter font-bold text-white mb-6 leading-tight">
+                    Get in <span class="text-secondary">Touch</span> with Us
+                </h1>
+                <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto leading-relaxed">
+                    Ready to join GMU's premier coding community? Contact us or register for membership with our streamlined onboarding process.
+                </p>
+                
+                <!-- Form Type Selector -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+                    <button id="contact-tab" class="btn-primary text-lg px-8 py-4 w-full sm:w-auto tab-button active">
+                        Contact Us
+                        <svg class="ml-2 h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-3.582 8-8 8a8.955 8.955 0 01-4.126-.98L3 20l1.98-5.874A8.955 8.955 0 013 12a8 8 0 018-8c4.418 0 8 3.582 8 8z" />
+                        </svg>
+                    </button>
+                    <button id="register-tab" class="btn-secondary text-lg px-8 py-4 w-full sm:w-auto tab-button">
+                        Register for Membership
+                        <svg class="ml-2 h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Contact Form -->
+            <div id="contact-form" class="form-container active">
+                <div class="card p-8 md:p-12">
+                    <div class="text-center mb-8">
+                        <h2 class="text-3xl font-inter font-bold text-text-primary mb-4">Contact GMU Coding Club</h2>
+                        <p class="text-xl text-text-secondary">Have questions? Need more information? We're here to help!</p>
+                    </div>
+
+                    <form id="contactForm" class="space-y-6">
+                        <!-- Contact Type Selection -->
+                        <div>
+                            <label class="block text-sm font-inter font-semibold text-text-primary mb-3">I am a:</label>
+                            <div class="grid md:grid-cols-3 gap-4">
+                                <label class="flex items-center p-4 border border-surface-200 rounded-lg cursor-pointer hover:border-accent transition-colors duration-200">
+                                    <input type="radio" name="contactType" value="student" class="text-accent focus:ring-accent mr-3" required>
+                                    <div>
+                                        <div class="font-medium text-text-primary">Student</div>
+                                        <div class="text-sm text-text-secondary">Current GMU student</div>
+                                    </div>
+                                </label>
+                                <label class="flex items-center p-4 border border-surface-200 rounded-lg cursor-pointer hover:border-accent transition-colors duration-200">
+                                    <input type="radio" name="contactType" value="faculty" class="text-accent focus:ring-accent mr-3" required>
+                                    <div>
+                                        <div class="font-medium text-text-primary">Faculty</div>
+                                        <div class="text-sm text-text-secondary">GMU faculty member</div>
+                                    </div>
+                                </label>
+                                <label class="flex items-center p-4 border border-surface-200 rounded-lg cursor-pointer hover:border-accent transition-colors duration-200">
+                                    <input type="radio" name="contactType" value="other" class="text-accent focus:ring-accent mr-3" required>
+                                    <div>
+                                        <div class="font-medium text-text-primary">Other</div>
+                                        <div class="text-sm text-text-secondary">Industry/Alumni</div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Basic Information -->
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="firstName" class="block text-sm font-inter font-semibold text-text-primary mb-2">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" class="input-field" required>
+                            </div>
+                            <div>
+                                <label for="lastName" class="block text-sm font-inter font-semibold text-text-primary mb-2">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" class="input-field" required>
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="email" class="block text-sm font-inter font-semibold text-text-primary mb-2">Email Address *</label>
+                                <input type="email" id="email" name="email" class="input-field" required>
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-inter font-semibold text-text-primary mb-2">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="input-field" placeholder="(555) 123-4567">
+                            </div>
+                        </div>
+
+                        <!-- Department Selection (for students/faculty) -->
+                        <div id="departmentSection" class="hidden">
+                            <label for="department" class="block text-sm font-inter font-semibold text-text-primary mb-2">Department/Major</label>
+                            <select id="department" name="department" class="input-field">
+                                <option value="">Select your department</option>
+                                <option value="computer-science">Computer Science</option>
+                                <option value="information-technology">Information Technology</option>
+                                <option value="cybersecurity">Cybersecurity Engineering</option>
+                                <option value="electrical-engineering">Electrical Engineering</option>
+                                <option value="software-engineering">Software Engineering</option>
+                                <option value="data-science">Data Science</option>
+                                <option value="other-engineering">Other Engineering</option>
+                                <option value="business">Business</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <!-- Inquiry Type -->
+                        <div>
+                            <label for="inquiryType" class="block text-sm font-inter font-semibold text-text-primary mb-2">What can we help you with? *</label>
+                            <select id="inquiryType" name="inquiryType" class="input-field" required>
+                                <option value="">Select inquiry type</option>
+                                <option value="general-info">General Information</option>
+                                <option value="club-activities">Club Activities & Events</option>
+                                <option value="membership">Membership Questions</option>
+                                <option value="collaboration">Collaboration Opportunities</option>
+                                <option value="technical-support">Technical Support</option>
+                                <option value="partnership">Industry Partnership</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <!-- Message -->
+                        <div>
+                            <label for="message" class="block text-sm font-inter font-semibold text-text-primary mb-2">Message *</label>
+                            <textarea id="message" name="message" rows="5" class="input-field" placeholder="Tell us more about your inquiry..." required></textarea>
+                        </div>
+
+                        <!-- Newsletter Subscription -->
+                        <div class="bg-surface p-6 rounded-lg border border-surface-200">
+                            <div class="flex items-start">
+                                <input type="checkbox" id="newsletter" name="newsletter" class="text-accent focus:ring-accent mt-1 mr-3">
+                                <div>
+                                    <label for="newsletter" class="font-medium text-text-primary cursor-pointer">Subscribe to our newsletter</label>
+                                    <p class="text-sm text-text-secondary mt-1">Get updates on events, workshops, and coding opportunities. Unsubscribe anytime.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CAPTCHA Placeholder -->
+                        <div class="bg-surface-100 p-4 rounded-lg border border-surface-200">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <input type="checkbox" id="captcha" name="captcha" class="text-accent focus:ring-accent mr-3" required>
+                                    <label for="captcha" class="text-sm text-text-primary">I'm not a robot</label>
+                                </div>
+                                <div class="w-12 h-12 bg-white border border-surface-200 rounded flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-text-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="text-center">
+                            <button type="submit" class="btn-primary text-lg px-8 py-4 w-full sm:w-auto">
+                                Send Message
+                                <svg class="ml-2 h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Registration Form -->
+            <div id="registration-form" class="form-container hidden">
+                <div class="card p-8 md:p-12">
+                    <div class="text-center mb-8">
+                        <h2 class="text-3xl font-inter font-bold text-text-primary mb-4">Join GMU Coding Club</h2>
+                        <p class="text-xl text-text-secondary">Start your journey with us! Complete the registration process below.</p>
+                    </div>
+
+                    <!-- Progress Indicator -->
+                    <div class="mb-8">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 bg-accent rounded-full flex items-center justify-center text-white text-sm font-bold step-indicator active" data-step="1">1</div>
+                                <span class="ml-2 text-sm font-medium text-text-primary">Basic Info</span>
+                            </div>
+                            <div class="flex-1 h-1 bg-surface-200 mx-4">
+                                <div class="h-full bg-accent transition-all duration-300" style="width: 33%"></div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 bg-surface-200 rounded-full flex items-center justify-center text-text-muted text-sm font-bold step-indicator" data-step="2">2</div>
+                                <span class="ml-2 text-sm font-medium text-text-muted">Interests</span>
+                            </div>
+                            <div class="flex-1 h-1 bg-surface-200 mx-4">
+                                <div class="h-full bg-surface-200 transition-all duration-300" style="width: 0%"></div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 bg-surface-200 rounded-full flex items-center justify-center text-text-muted text-sm font-bold step-indicator" data-step="3">3</div>
+                                <span class="ml-2 text-sm font-medium text-text-muted">Confirmation</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="registrationForm" class="space-y-6">
+                        <!-- Step 1: Basic Information -->
+                        <div id="step1" class="registration-step active">
+                            <h3 class="text-xl font-inter font-semibold text-text-primary mb-6">Basic Information</h3>
+                            
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="regFirstName" class="block text-sm font-inter font-semibold text-text-primary mb-2">First Name *</label>
+                                    <input type="text" id="regFirstName" name="regFirstName" class="input-field" required>
+                                </div>
+                                <div>
+                                    <label for="regLastName" class="block text-sm font-inter font-semibold text-text-primary mb-2">Last Name *</label>
+                                    <input type="text" id="regLastName" name="regLastName" class="input-field" required>
+                                </div>
+                            </div>
+
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="regEmail" class="block text-sm font-inter font-semibold text-text-primary mb-2">GMU Email Address *</label>
+                                    <input type="email" id="regEmail" name="regEmail" class="input-field" placeholder="yourname@gmu.edu" required>
+                                </div>
+                                <div>
+                                    <label for="studentId" class="block text-sm font-inter font-semibold text-text-primary mb-2">Student ID *</label>
+                                    <input type="text" id="studentId" name="studentId" class="input-field" placeholder="G12345678" required>
+                                </div>
+                            </div>
+
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="regDepartment" class="block text-sm font-inter font-semibold text-text-primary mb-2">Department/Major *</label>
+                                    <select id="regDepartment" name="regDepartment" class="input-field" required>
+                                        <option value="">Select your department</option>
+                                        <option value="computer-science">Computer Science</option>
+                                        <option value="information-technology">Information Technology</option>
+                                        <option value="cybersecurity">Cybersecurity Engineering</option>
+                                        <option value="electrical-engineering">Electrical Engineering</option>
+                                        <option value="software-engineering">Software Engineering</option>
+                                        <option value="data-science">Data Science</option>
+                                        <option value="other-engineering">Other Engineering</option>
+                                        <option value="business">Business</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="graduationYear" class="block text-sm font-inter font-semibold text-text-primary mb-2">Expected Graduation *</label>
+                                    <select id="graduationYear" name="graduationYear" class="input-field" required>
+                                        <option value="">Select year</option>
+                                        <option value="2025">Spring 2025</option>
+                                        <option value="2025-fall">Fall 2025</option>
+                                        <option value="2026">Spring 2026</option>
+                                        <option value="2026-fall">Fall 2026</option>
+                                        <option value="2027">Spring 2027</option>
+                                        <option value="2027-fall">Fall 2027</option>
+                                        <option value="2028">Spring 2028</option>
+                                        <option value="later">Later</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="text-right">
+                                <button type="button" id="nextStep1" class="btn-primary">
+                                    Next Step
+                                    <svg class="ml-2 h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Interests & Clubs -->
+                        <div id="step2" class="registration-step hidden">
+                            <h3 class="text-xl font-inter font-semibold text-text-primary mb-6">Choose Your Interests</h3>
+                            
+                            <div class="mb-6">
+                                <label class="block text-sm font-inter font-semibold text-text-primary mb-3">Which clubs interest you? (Select all that apply)</label>
+                                <div class="grid md:grid-cols-2 gap-4">
+                                    <label class="flex items-start p-4 border border-surface-200 rounded-lg cursor-pointer hover:border-accent transition-colors duration-200">
+                                        <input type="checkbox" name="clubs" value="web-development" class="text-accent focus:ring-accent mt-1 mr-3">
+                                        <div>
+                                            <div class="font-medium text-text-primary">Web Development</div>
+                                            <div class="text-sm text-text-secondary">Full-stack development, modern frameworks, responsive design</div>
+                                        </div>
+                                    </label>
+                                    <label class="flex items-start p-4 border border-surface-200 rounded-lg cursor-pointer hover:border-accent transition-colors duration-200">
+                                        <input type="checkbox" name="clubs" value="ai-ml" class="text-accent focus:ring-accent mt-1 mr-3">
+                                        <div>
+                                            <div class="font-medium text-text-primary">AI & Machine Learning</div>
+                                            <div class="text-sm text-text-secondary">Neural networks, data science, ML projects</div>
+                                        </div>
+                                    </label>
+                                    <label class="flex items-start p-4 border border-surface-200 rounded-lg cursor-pointer hover:border-accent transition-colors duration-200">
+                                        <input type="checkbox" name="clubs" value="cybersecurity" class="text-accent focus:ring-accent mt-1 mr-3">
+                                        <div>
+                                            <div class="font-medium text-text-primary">Cybersecurity</div>
+                                            <div class="text-sm text-text-secondary">Ethical hacking, security analysis, digital forensics</div>
+                                        </div>
+                                    </label>
+                                    <label class="flex items-start p-4 border border-surface-200 rounded-lg cursor-pointer hover:border-accent transition-colors duration-200">
+                                        <input type="checkbox" name="clubs" value="embedded-systems" class="text-accent focus:ring-accent mt-1 mr-3">
+                                        <div>
+                                            <div class="font-medium text-text-primary">Embedded Systems</div>
+                                            <div class="text-sm text-text-secondary">IoT development, microcontrollers, hardware programming</div>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="mb-6">
+                                <label for="experience" class="block text-sm font-inter font-semibold text-text-primary mb-2">Programming Experience Level</label>
+                                <select id="experience" name="experience" class="input-field" required>
+                                    <option value="">Select your level</option>
+                                    <option value="beginner">Beginner (Just starting out)</option>
+                                    <option value="intermediate">Intermediate (Some projects completed)</option>
+                                    <option value="advanced">Advanced (Multiple languages/frameworks)</option>
+                                    <option value="expert">Expert (Professional experience)</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-6">
+                                <label for="goals" class="block text-sm font-inter font-semibold text-text-primary mb-2">What are your goals? (Optional)</label>
+                                <textarea id="goals" name="goals" rows="3" class="input-field" placeholder="Tell us about your coding goals and what you hope to achieve..."></textarea>
+                            </div>
+
+                            <div class="flex justify-between">
+                                <button type="button" id="prevStep2" class="btn-secondary">
+                                    <svg class="mr-2 h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16l-4-4m0 0l4-4m-4 4h14" />
+                                    </svg>
+                                    Previous
+                                </button>
+                                <button type="button" id="nextStep2" class="btn-primary">
+                                    Next Step
+                                    <svg class="ml-2 h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Confirmation -->
+                        <div id="step3" class="registration-step hidden">
+                            <h3 class="text-xl font-inter font-semibold text-text-primary mb-6">Confirmation & Preferences</h3>
+                            
+                            <!-- Summary -->
+                            <div class="bg-surface p-6 rounded-lg border border-surface-200 mb-6">
+                                <h4 class="font-inter font-semibold text-text-primary mb-4">Registration Summary</h4>
+                                <div id="registrationSummary" class="space-y-2 text-sm text-text-secondary">
+                                    <!-- Summary will be populated by JavaScript -->
+                                </div>
+                            </div>
+
+                            <!-- Communication Preferences -->
+                            <div class="mb-6">
+                                <label class="block text-sm font-inter font-semibold text-text-primary mb-3">Communication Preferences</label>
+                                <div class="space-y-3">
+                                    <label class="flex items-start">
+                                        <input type="checkbox" name="communications" value="newsletter" class="text-accent focus:ring-accent mt-1 mr-3" checked>
+                                        <div>
+                                            <div class="font-medium text-text-primary">Newsletter & Updates</div>
+                                            <div class="text-sm text-text-secondary">Weekly newsletter with events, opportunities, and tech news</div>
+                                        </div>
+                                    </label>
+                                    <label class="flex items-start">
+                                        <input type="checkbox" name="communications" value="events" class="text-accent focus:ring-accent mt-1 mr-3" checked>
+                                        <div>
+                                            <div class="font-medium text-text-primary">Event Notifications</div>
+                                            <div class="text-sm text-text-secondary">Reminders for workshops, meetings, and special events</div>
+                                        </div>
+                                    </label>
+                                    <label class="flex items-start">
+                                        <input type="checkbox" name="communications" value="opportunities" class="text-accent focus:ring-accent mt-1 mr-3">
+                                        <div>
+                                            <div class="font-medium text-text-primary">Career Opportunities</div>
+                                            <div class="text-sm text-text-secondary">Internship and job opportunities from our industry partners</div>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Terms and Conditions -->
+                            <div class="bg-surface-100 p-4 rounded-lg border border-surface-200 mb-6">
+                                <label class="flex items-start">
+                                    <input type="checkbox" id="terms" name="terms" class="text-accent focus:ring-accent mt-1 mr-3" required>
+                                    <div class="text-sm">
+                                        <span class="font-medium text-text-primary">I agree to the </span>
+                                        <a href="javascript:void(0)" class="text-accent hover:text-accent-600 underline">Terms of Service</a>
+                                        <span class="font-medium text-text-primary"> and </span>
+                                        <a href="javascript:void(0)" class="text-accent hover:text-accent-600 underline">Privacy Policy</a>
+                                        <span class="text-text-secondary">. I understand that my information will be used to manage my membership and send relevant communications.</span>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="flex justify-between">
+                                <button type="button" id="prevStep3" class="btn-secondary">
+                                    <svg class="mr-2 h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16l-4-4m0 0l4-4m-4 4h14" />
+                                    </svg>
+                                    Previous
+                                </button>
+                                <button type="submit" class="btn-primary">
+                                    Complete Registration
+                                    <svg class="ml-2 h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-inter font-bold text-text-primary mb-6">
+                    Other Ways to <span class="text-primary">Connect</span>
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Prefer to reach out directly? Here are additional ways to get in touch with our team.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Office Location -->
+                <div class="card p-8 text-center hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-inter font-semibold text-text-primary mb-4">Visit Our Office</h3>
+                    <p class="text-text-secondary mb-4">Engineering Building, Room 2430<br>George Mason University<br>4400 University Drive<br>Fairfax, VA 22030</p>
+                    <p class="text-sm text-text-muted">Office Hours: Mon-Fri 10AM-4PM</p>
+                </div>
+
+                <!-- Email Contact -->
+                <div class="card p-8 text-center hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-secondary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-inter font-semibold text-text-primary mb-4">Email Us</h3>
+                    <p class="text-text-secondary mb-4">
+                        <a href="mailto:info@gmucodingclub.org" class="text-accent hover:text-accent-600 transition-colors duration-200">info@gmucodingclub.org</a>
+                    </p>
+                    <p class="text-text-secondary mb-2">
+                        <a href="mailto:president@gmucodingclub.org" class="text-accent hover:text-accent-600 transition-colors duration-200">president@gmucodingclub.org</a>
+                    </p>
+                    <p class="text-sm text-text-muted">We respond within 24 hours</p>
+                </div>
+
+                <!-- Social Media -->
+                <div class="card p-8 text-center hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-accent-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-inter font-semibold text-text-primary mb-4">Follow Us</h3>
+                    <div class="flex justify-center space-x-4 mb-4">
+                        <a href="javascript:void(0)" class="text-text-muted hover:text-accent transition-colors duration-200">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-text-muted hover:text-accent transition-colors duration-200">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-text-muted hover:text-accent transition-colors duration-200">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.347-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <p class="text-sm text-text-muted">Stay updated with our latest activities</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success/Error Messages -->
+    <div id="successMessage" class="fixed top-4 right-4 bg-success text-white px-6 py-4 rounded-lg shadow-lg transform translate-x-full transition-transform duration-300 z-50">
+        <div class="flex items-center">
+            <svg class="w-5 h-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+            </svg>
+            <span id="successText">Message sent successfully!</span>
+        </div>
+    </div>
+
+    <div id="errorMessage" class="fixed top-4 right-4 bg-error text-white px-6 py-4 rounded-lg shadow-lg transform translate-x-full transition-transform duration-300 z-50">
+        <div class="flex items-center">
+            <svg class="w-5 h-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+            <span id="errorText">Please check your information and try again.</span>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-secondary mr-3" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                        <h3 class="text-xl font-inter font-bold">GMU Coding Club Hub</h3>
+                    </div>
+                    <p class="text-white/80 mb-6 max-w-md">
+                        Igniting Innovation, Inspiring Transformation. Where Code Meets Community at George Mason University.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-white/60 hover:text-secondary transition-colors duration-200">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-white/60 hover:text-secondary transition-colors duration-200">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-white/60 hover:text-secondary transition-colors duration-200">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-white/60 hover:text-secondary transition-colors duration-200">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.347-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-inter font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="club_selection_hub.html" class="text-white/80 hover:text-secondary transition-colors duration-200">All Clubs</a></li>
+                        <li><a href="web_development_club_page.html" class="text-white/80 hover:text-secondary transition-colors duration-200">Projects</a></li>
+                        <li><a href="contact_registration_form.html" class="text-white/80 hover:text-secondary transition-colors duration-200">Events</a></li>
+                        <li><a href="registration_screen.html" class="text-white/80 hover:text-secondary transition-colors duration-200">Join Now</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-lg font-inter font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-white/80">
+                        <li>George Mason University</li>
+                        <li>4400 University Drive</li>
+                        <li>Fairfax, VA 22030</li>
+                        <li class="pt-2">
+                            <a href="mailto:info@gmucodingclub.org" class="hover:text-secondary transition-colors duration-200">
+                                info@gmucodingclub.org
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 mt-12 pt-8 text-center">
+                <p class="text-white/60">
+                    © 2025 GMU Coding Club Hub. All Rights Reserved. | 
+                    <a href="javascript:void(0)" class="hover:text-secondary transition-colors duration-200">Privacy Policy</a> | 
+                    <a href="javascript:void(0)" class="hover:text-secondary transition-colors duration-200">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Tab Switching
+        const contactTab = document.getElementById('contact-tab');
+        const registerTab = document.getElementById('register-tab');
+        const contactForm = document.getElementById('contact-form');
+        const registrationForm = document.getElementById('registration-form');
+
+        contactTab.addEventListener('click', function() {
+            contactTab.classList.add('active');
+            registerTab.classList.remove('active');
+            contactForm.classList.add('active');
+            contactForm.classList.remove('hidden');
+            registrationForm.classList.remove('active');
+            registrationForm.classList.add('hidden');
+        });
+
+        registerTab.addEventListener('click', function() {
+            registerTab.classList.add('active');
+            contactTab.classList.remove('active');
+            registrationForm.classList.add('active');
+            registrationForm.classList.remove('hidden');
+            contactForm.classList.remove('active');
+            contactForm.classList.add('hidden');
+        });
+
+        // Contact Form Logic
+        const contactTypeRadios = document.querySelectorAll('input[name="contactType"]');
+        const departmentSection = document.getElementById('departmentSection');
+
+        contactTypeRadios.forEach(radio => {
+            radio.addEventListener('change', function() {
+                if (this.value === 'student' || this.value === 'faculty') {
+                    departmentSection.classList.remove('hidden');
+                } else {
+                    departmentSection.classList.add('hidden');
+                }
+            });
+        });
+
+        // Registration Form Multi-step Logic
+        let currentStep = 1;
+        const totalSteps = 3;
+
+        function updateProgressBar() {
+            const progressBar = document.querySelector('.h-full.bg-accent');
+            const percentage = ((currentStep - 1) / (totalSteps - 1)) * 100;
+            progressBar.style.width = percentage + '%';
+
+            // Update step indicators
+            document.querySelectorAll('.step-indicator').forEach((indicator, index) => {
+                const stepNumber = index + 1;
+                if (stepNumber <= currentStep) {
+                    indicator.classList.add('active');
+                    indicator.classList.remove('bg-surface-200');
+                    indicator.classList.add('bg-accent');
+                    indicator.classList.remove('text-text-muted');
+                    indicator.classList.add('text-white');
+                } else {
+                    indicator.classList.remove('active');
+                    indicator.classList.add('bg-surface-200');
+                    indicator.classList.remove('bg-accent');
+                    indicator.classList.add('text-text-muted');
+                    indicator.classList.remove('text-white');
+                }
+            });
+        }
+
+        function showStep(step) {
+            document.querySelectorAll('.registration-step').forEach(stepDiv => {
+                stepDiv.classList.add('hidden');
+                stepDiv.classList.remove('active');
+            });
+            
+            const targetStep = document.getElementById('step' + step);
+            targetStep.classList.remove('hidden');
+            targetStep.classList.add('active');
+            
+            currentStep = step;
+            updateProgressBar();
+        }
+
+        // Step navigation
+        document.getElementById('nextStep1').addEventListener('click', function() {
+            if (validateStep1()) {
+                showStep(2);
+            }
+        });
+
+        document.getElementById('nextStep2').addEventListener('click', function() {
+            if (validateStep2()) {
+                updateRegistrationSummary();
+                showStep(3);
+            }
+        });
+
+        document.getElementById('prevStep2').addEventListener('click', function() {
+            showStep(1);
+        });
+
+        document.getElementById('prevStep3').addEventListener('click', function() {
+            showStep(2);
+        });
+
+        // Form Validation
+        function validateStep1() {
+            const requiredFields = ['regFirstName', 'regLastName', 'regEmail', 'studentId', 'regDepartment', 'graduationYear'];
+            let isValid = true;
+
+            requiredFields.forEach(fieldId => {
+                const field = document.getElementById(fieldId);
+                if (!field.value.trim()) {
+                    field.classList.add('border-error');
+                    isValid = false;
+                } else {
+                    field.classList.remove('border-error');
+                }
+            });
+
+            if (!isValid) {
+                showMessage('Please fill in all required fields.', 'error');
+            }
+
+            return isValid;
+        }
+
+        function validateStep2() {
+            const clubs = document.querySelectorAll('input[name="clubs"]:checked');
+            const experience = document.getElementById('experience').value;
+
+            if (clubs.length === 0) {
+                showMessage('Please select at least one club that interests you.', 'error');
+                return false;
+            }
+
+            if (!experience) {
+                showMessage('Please select your programming experience level.', 'error');
+                return false;
+            }
+
+            return true;
+        }
+
+        function updateRegistrationSummary() {
+            const firstName = document.getElementById('regFirstName').value;
+            const lastName = document.getElementById('regLastName').value;
+            const email = document.getElementById('regEmail').value;
+            const department = document.getElementById('regDepartment').value;
+            const clubs = Array.from(document.querySelectorAll('input[name="clubs"]:checked')).map(cb => cb.value);
+            const experience = document.getElementById('experience').value;
+
+            const summaryDiv = document.getElementById('registrationSummary');
+            summaryDiv.innerHTML = `
+                <div><strong>Name:</strong> ${firstName} ${lastName}</div>
+                <div><strong>Email:</strong> ${email}</div>
+                <div><strong>Department:</strong> ${department}</div>
+                <div><strong>Selected Clubs:</strong> ${clubs.join(', ')}</div>
+                <div><strong>Experience Level:</strong> ${experience}</div>
+            `;
+        }
+
+        // Form Submissions
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Simulate form submission
+            setTimeout(() => {
+                showMessage('Thank you for contacting us! We\'ll get back to you within 24 hours.', 'success');
+                this.reset();
+                departmentSection.classList.add('hidden');
+            }, 1000);
+        });
+
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const terms = document.getElementById('terms').checked;
+            if (!terms) {
+                showMessage('Please accept the terms and conditions to complete registration.', 'error');
+                return;
+            }
+
+            // Simulate form submission
+            setTimeout(() => {
+                showMessage('Registration successful! Welcome to GMU Coding Club. Check your email for next steps.', 'success');
+                // Reset form and go back to step 1
+                this.reset();
+                showStep(1);
+            }, 1500);
+        });
+
+        // Message Display
+        function showMessage(text, type) {
+            const messageDiv = document.getElementById(type + 'Message');
+            const textSpan = document.getElementById(type + 'Text');
+            
+            textSpan.textContent = text;
+            messageDiv.classList.remove('translate-x-full');
+            
+            setTimeout(() => {
+                messageDiv.classList.add('translate-x-full');
+            }, 5000);
+        }
+
+        // Form Data Persistence (Local Storage)
+        function saveFormData() {
+            const formData = new FormData(document.getElementById('contactForm'));
+            const regFormData = new FormData(document.getElementById('registrationForm'));
+            
+            localStorage.setItem('contactFormData', JSON.stringify(Object.fromEntries(formData)));
+            localStorage.setItem('registrationFormData', JSON.stringify(Object.fromEntries(regFormData)));
+        }
+
+        function loadFormData() {
+            const contactData = localStorage.getItem('contactFormData');
+            const regData = localStorage.getItem('registrationFormData');
+            
+            if (contactData) {
+                const data = JSON.parse(contactData);
+                Object.keys(data).forEach(key => {
+                    const field = document.querySelector(`[name="${key}"]`);
+                    if (field) field.value = data[key];
+                });
+            }
+            
+            if (regData) {
+                const data = JSON.parse(regData);
+                Object.keys(data).forEach(key => {
+                    const field = document.querySelector(`[name="${key}"]`);
+                    if (field) field.value = data[key];
+                });
+            }
+        }
+
+        // Auto-save form data
+        document.addEventListener('input', saveFormData);
+        document.addEventListener('change', saveFormData);
+
+        // Load saved data on page load
+        document.addEventListener('DOMContentLoaded', loadFormData);
+
+        // Initialize
+        updateProgressBar();
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
